@@ -1,0 +1,81 @@
+  
+      
+h4{
+    color:aqua;
+    font-style: italic;
+}
+
+ .yazi-ozellik{
+            color:red;
+            font-style:italic;
+            background-color: cadetblue;
+  }
+    .vertical {
+    list-style-type: none;
+    width: 30%;
+
+    }
+    .vertical li a{
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    } 
+    .vertical li {
+    padding: 10px;
+    background-color: #3f3f3f;
+
+    }
+    .vertical li:hover{
+        background-color: red;
+        transition: 0.7s;
+    }
+    .vertical li:nth-child(1) {
+        background-color: green;
+    }
+      .horizantal {
+    list-style-type: none;
+    width: 100%;
+    background-color: #3f3f3f;
+
+    }
+    .horizantal li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    } 
+    .horizantal li {
+    display: inline-block;
+    width: 100px;
+    margin-left: -30px;
+    margin-right: 20px;
+    padding: 10px;
+
+    }
+    .horizantal li a:hover {
+      color: red;
+      transition: 0.7s;
+
+    }
+  
+    .horizantal  li:nth-child(1) {
+        background-color: green;
+    }
+ 
+    .news-content{
+      display:none;
+      position:absolute;
+      z-index:1 ;
+      top: 100½;
+      margin-top: 10px;
+      margin-left: -14px;
+      width: 100px;
+    }
+    .news-content li{
+      background-color: #3f3f3f;
+    }
+      
+ .horizantal li:hover .news-content{
+  display: block;
+ }
